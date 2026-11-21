@@ -14,6 +14,7 @@ I have taught the following classes as a full-time teaching assistant during my 
 * Semester 2 2023/2024
 
 ### **Introduction to Operating Systems (CS2106)**
+* Semester 1 2026/2027
 * Semester 2 2025/2026
 * Semester 1 2021/2022
 
